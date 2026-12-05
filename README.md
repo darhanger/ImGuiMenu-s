@@ -33,4 +33,5 @@ All the uploaded projects have not been fully reviewed, analized. If you find so
 | **22** | ![22](https://github.com/user-attachments/assets/12de6ad7-417a-471b-af4a-9bc36fdc2cd3)                                            |
 | **23** | ![23](https://github.com/user-attachments/assets/06d2c47e-ba39-4976-8158-781d11ab54b8)                                            |
 | **24** | ![24](https://github.com/user-attachments/assets/3efa5261-4c5a-4f34-86f3-b8d9f804fd22)                                            |
-| **25** | ![24](https://github.com/user-attachments/assets/f43e3474-d671-47db-bd8e-3ece1041e9fe)                                            |
+| **25** | ![25](https://github.com/user-attachments/assets/f43e3474-d671-47db-bd8e-3ece1041e9fe)                                            |
+| **26** | ![26](https://github.com/user-attachments/assets/f43c8456-efa9-4a68-803a-82845898714a)                                            |
